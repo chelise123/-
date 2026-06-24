@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>中老年肌少症膳食指导工具</title>
+</head>
+<body style="margin:0;">
+<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/latest/libs/cn/index.js"></script>
+<script>
+new CozeWebSDK.WebChatClient({
+config: {
+bot_id: 7654923116556369954,
+token: pat_kuqwmJJF61Dz7bavIqCXZ8NykOgiOA0aaAi6L10W6VyU9oebguPCvRreOJxF5RI3,
+},
+componentProps: {
+title: 7654923116556369954
+
+令牌：pat_kuqwmJJF61Dz7bavIqCXZ8NykOgiOA0aaAi6L10W6VyU9oebguPCvRreOJxF5RI3,
+icon: '',
+},
+});
+</script>
+</body>
+</html>
